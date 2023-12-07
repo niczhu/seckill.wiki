@@ -3,6 +3,7 @@ com.ucap.common.action.BaseAction#prepareParam
 - menueId
 - opList
 - forSel
+- todo  跳转目标页
 - 分页pageNum , start ,limit
 
 Action类中封装的属性需要有get/set，自动传入jsp中；
