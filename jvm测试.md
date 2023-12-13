@@ -1,3 +1,5 @@
+```java
+
  private Map<String, Object> pageQueryMap = new HashMap<>();
     private Map<String, Object> byIdQuery = new HashMap<>();
     private Map<String, Object> data;
@@ -58,3 +60,5 @@
         suggestService.save(suggest);
         return "none";
     }
+
+```
